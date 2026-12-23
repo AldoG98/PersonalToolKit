@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+
+#Python cache files
+__pycache__/
+*.pyc
+
+# Local application data 
+data/
+logs/
+
+# Sensitive configuration
+.env
+.env.*
+
+# Editor settings
+.vscode/
