@@ -19,3 +19,24 @@ user_name = input("Enter your name: ")
 print(f"Hello, {user_name}!")
 search_query = input("What do you want to search for: ")
 print(f"Searching for {search_query}...", (type(search_query)), sep="\n")
+
+if debug_mode:
+    print("Debug mode is enabled.")
+else:
+    print("Debug mode is disabled.")
+
+print("Welcome to the PersonalToolkit Menu!")
+print("1. File and Folder Finder")
+print("2. File Organizer")
+print("3. Exit the application")
+
+choice = input("Select an option from the PersonalToolKit Menu: ")
+
+if choice == "1":
+    print("Opening File and Folder Finder ...")
+elif choice == "2":
+    print("Opening File organizer ...")
+elif choice == "3":
+    print("exiting the application ...")
+else:
+    print("Invalid option. Please select a valid option from the menu.")
