@@ -25,18 +25,21 @@ if debug_mode:
 else:
     print("Debug mode is disabled.")
 
-print("Welcome to the PersonalToolkit Menu!")
-print("1. File and Folder Finder")
-print("2. File Organizer")
-print("3. Exit the application")
+while True:
+    print("Welcome to the PersonalToolkit Menu!")
+    print("1. File and Folder Finder")
+    print("2. File Organizer")
+    print("3. Exit the application")
 
-choice = input("Select an option from the PersonalToolKit Menu: ")
+    choice = input("Select an option from the PersonalToolKit Menu: ")
 
-if choice == "1":
-    print("Opening File and Folder Finder ...")
-elif choice == "2":
-    print("Opening File organizer ...")
-elif choice == "3":
-    print("exiting the application ...")
-else:
-    print("Invalid option. Please select a valid option from the menu.")
+    if choice == "1":
+        print("Opening File and Folder Finder ...")
+    elif choice == "2":
+        print("Opening File organizer ...")
+    elif choice == "3":
+        print("exiting the application ..." )
+        break
+    else:
+        print("Invalid option. Please select a valid option from the menu.")
+
